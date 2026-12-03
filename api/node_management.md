@@ -312,7 +312,7 @@ Retrieve a node.
 	"down": True,
 	"enable_dfs": False,
 	"enable_dhcp": False,
-	"enable_troubleshooting_until": None,
+	"enable_troubleshooting_until": False,
 	"expedite_upgrade": False,
 	"firmware_flags": [],
 	"firmware_version": "7.0.22-cdb46dd42ccbc8f108b94c1d8",
